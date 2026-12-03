@@ -1,6 +1,6 @@
 Hi, I'm Sam, a computer engineering student at Stevens Institute of Technology. I build computers from scratch: the hardware, the software running on it, and even the programming language.
 
-![My FPGA computer at my desk, running its own desktop](https://github.com/SynoCantCode/fpga-homebrew-computer/raw/main/docs/images/desk-setup.jpg)
+![Glass, water and a fading pane, rendered by my game console GPU's model](https://github.com/SynoCantCode/fpga-game-console/raw/main/docs/images/transparency.png)
 
 | Project | What it is |
 |---|---|
